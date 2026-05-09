@@ -1,0 +1,62 @@
+{
+  "name": "parts-parser",
+  "version": "0.1.0",
+  "description": "React component library that renders Vercel AI SDK parts arrays as styled HTML via a single component tag",
+  "author": "Tarun Tomar <taruntomar@npm>",
+  "license": "MIT",
+  "keywords": [
+    "ai",
+    "vercel-ai-sdk",
+    "parts",
+    "renderer",
+    "react",
+    "markdown",
+    "streaming",
+    "llm",
+    "chatbot"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TarunT0mar/parts-parser.git"
+  },
+  "homepage": "https://github.com/TarunT0mar/parts-parser",
+  "bugs": {
+    "url": "https://github.com/TarunT0mar/parts-parser/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsup --watch",
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/react-syntax-highlighter": "^15.5.13",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "react-markdown": "^10.1.0",
+    "react-syntax-highlighter": "^16.1.1"
+  }
+}
